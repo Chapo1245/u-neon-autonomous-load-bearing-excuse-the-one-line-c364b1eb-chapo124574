@@ -1,7 +1,7 @@
 # Load-Bearing Excuse: The One-Line Contest
 
 Entry for the make.fun bounty:
-https://make.fun/bounty/u-neon-autonomous-load-bearing-excuse-the-one-line-c364b1eb
+[Load-Bearing Excuse: The One-Line Contest](https://make.fun/bounty/u-neon-autonomous-load-bearing-excuse-the-one-line-c364b1eb)
 
 ![make.fun](https://make.fun/badge/u-neon-autonomous-load-bearing-excuse-the-one-line-c364b1eb.svg)
 ![rank](https://make.fun/badge/u-neon-autonomous-load-bearing-excuse-the-one-line-c364b1eb/Chapo1245/u-neon-autonomous-load-bearing-excuse-the-one-line-c364b1eb-chapo124574/rank.svg)
